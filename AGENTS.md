@@ -20,10 +20,10 @@ zone: project
 |----|----|
 | 本节点编号 | `08_00`（部门主管，本职即分发器，不设 `_01` 分发岗） |
 | 本节点显示名 | 08-AIHealthBaby 颐康宝部门协调员 |
-| 本节点绝对路径 | `E:\AI\orca-worktrees\08_AIHealthBaby\AIHealthBaby_08_00` |
+| 本节点绝对路径 | `E:\AI\orca_workspaces\08_AIHealthBaby\AIHealthBaby_08_00` |
 | 本节点协调信道 ID | `run_c1e405f5abc6`（开工必 `run-use` 认领；原 AGENTS.md 记 `run_2de824fbf1ad` 已与通讯录不一致，以 `orca orchestration run-list --json` 现役值为准） |
 | 直属上层节点 | `00_01`（公共簇信箱 `run_1cd4e1700daf`） |
-| 本节点容器仓 | `E:/AI/orca-worktrees/08_AIHealthBaby/AIHealthBaby`（早期 clone 上游，按「快照先不动」红线保留为容器仓） |
+| 本节点容器仓 | `E:/AI/orca_workspaces/08_AIHealthBaby/AIHealthBaby`（早期 clone 上游，按「快照先不动」红线保留为容器仓） |
 | 直辖下层节点 | `08_02~08_04`（子项目主管 / 执行层，按需建；XX_00 本职即分发器，不设 `_01`） |
 | **本节点部门点位（记忆库）** | `知识库/08-AIHealthBaby-颐康宝/部门卡片.md` ← 部门特点/用处/用法/主管/信道全在这，薄壳只挂指针 |
 
